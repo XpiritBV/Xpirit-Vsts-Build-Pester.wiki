@@ -1,4 +1,4 @@
-# Welcome to t# he Xpirit-Vsts-Build-Pester wiki!
+# Welcome to the Xpirit-Vsts-Build-Pester wiki!
 
 ## Get started
 

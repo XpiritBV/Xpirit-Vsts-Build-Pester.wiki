@@ -2,5 +2,5 @@
 
 ## Get started
 
-Unit testing with perster unit test framework:
+Unit testing with pester unit test framework:
 https://github.com/pester
